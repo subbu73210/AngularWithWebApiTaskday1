@@ -1,0 +1,6 @@
+@AngularWithWebApiTaskday1_HostAddress = http://localhost:5069
+
+GET {{AngularWithWebApiTaskday1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

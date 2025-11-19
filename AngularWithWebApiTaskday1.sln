@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AngularWithWebApiTaskday1", "AngularWithWebApiTaskday1\AngularWithWebApiTaskday1.csproj", "{718129E8-8202-413F-985B-4D00F6E65E0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{718129E8-8202-413F-985B-4D00F6E65E0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{718129E8-8202-413F-985B-4D00F6E65E0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{718129E8-8202-413F-985B-4D00F6E65E0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{718129E8-8202-413F-985B-4D00F6E65E0F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {839090A0-0207-431A-BD04-17B5C629A77C}
+	EndGlobalSection
+EndGlobal
